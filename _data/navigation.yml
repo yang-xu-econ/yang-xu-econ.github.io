@@ -8,5 +8,8 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Presentations"
+    url: /presentations/
+
   - title: "CV"
     url: /cv/
