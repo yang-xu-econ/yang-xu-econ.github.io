@@ -49,7 +49,7 @@ redirect_from:
 <div class="home-intro">
 <p>Welcome! I am a PhD candidate in Economics at the University of Oxford, supervised by Prof.&nbsp;<a href="https://www.homepages.ucl.ac.uk/~uctpmw0/">Martin Weidner</a> and Prof.&nbsp;<a href="https://sites.google.com/site/banudemirpakel/">Banu Demir</a>.</p>
 
-<p>My main research interest is in econometrics, with a focus on networks. Network data are often incomplete, and I develop methods for partially observed networks.</p>
+<p>My main research interest is in econometrics, with a focus on networks. Network data are often incomplete, and I develop methods for networks that are partially observed or measured with error.</p>
 
 <p>In particular, I design econometric tools for research in development economics. I also work on applied projects in international trade.</p>
 
